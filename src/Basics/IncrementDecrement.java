@@ -6,7 +6,7 @@ public class IncrementDecrement {
 
         int A = 7;
         System.out.println(++A); // 8 //pre Increment
-        System.out.println(A++); // 8  //post Increment
+        System.out.println(A++); // 8  //post Increment 9
         System.out.println(++A); // 10
 
 

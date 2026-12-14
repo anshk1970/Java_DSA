@@ -11,6 +11,5 @@ public class  ARaiseToThePowerB {
             pow*= a;
         }
         System.out.println(a+" raised to the power "+b+" is "+pow);
-
     }
 }

@@ -12,8 +12,6 @@ public class ProfitOrLoss {
         else if (SP==CP) System.out.print("NO PROFIT NO LOSS");
         else System.out.print("LOSS: "+(CP-SP));
 
-
-
     }
 
 }

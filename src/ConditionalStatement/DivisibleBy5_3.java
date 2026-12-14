@@ -9,7 +9,7 @@ public class DivisibleBy5_3 {
         System.out.print("BOTH");
     else if(x%5!=0 && x%3!=0)
         System.out.print("NO BOTH");
-else if(x%5==0)
+    else if(x%5==0)
         System.out.print("ONLY BY 5");
     else {
         System.out.print("ONLY BY 3");

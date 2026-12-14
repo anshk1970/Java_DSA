@@ -31,7 +31,6 @@ public class GreatestOfThree {
                 System.out.println(z);
         }
 
-
        // WITH TERNARY OPERATOR
        // System.out.print((x>y) ?((x>z)? "X OP" : "Z OP") :((y>z)? "Y OP":"Z OP"));
 

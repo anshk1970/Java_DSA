@@ -7,6 +7,5 @@ public class DoWhileLoop {    //Kam se kam ek bar chalta hi hai
             System.out.println("Ansh");  //work
             i++;  //increment
         }while(i<=10);  //condition
-
     }
 }

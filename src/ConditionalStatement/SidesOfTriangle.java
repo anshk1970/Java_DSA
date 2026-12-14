@@ -8,11 +8,8 @@ public class SidesOfTriangle {
         int x = sc.nextInt();
         int y = sc.nextInt();
         int z = sc.nextInt();
-        if(x+y>z && x+z>y && y+z>x )
-            System.out.print("VALID TRIANGLE");
+        if(x+y>z && x+z>y && y+z>x ) System.out.print("VALID TRIANGLE");
         else System.out.print("INVALID TRIANGLE");
-
-
 
     }
 }

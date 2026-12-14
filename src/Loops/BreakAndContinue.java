@@ -6,8 +6,5 @@ public class BreakAndContinue {
             if(i==7) break;
             System.out.println(i);
         }
-
     }
-
-
 }

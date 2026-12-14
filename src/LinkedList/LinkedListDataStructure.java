@@ -60,7 +60,7 @@ class LinkedList{    //User Defined Data Structure
     }
 
     void insertAtIdx(int val , int idx){
-        if(idx<0 || idx>size) System.out.println("Invaid index");
+        if(idx<0 || idx>size) return;
     else if(idx==0) addAtHead(val);
     else if(idx==size) addAtTail(val);
     else {
@@ -77,10 +77,7 @@ class LinkedList{    //User Defined Data Structure
     }
 
     void deleteAtIdx(int idx){
-        if(idx<0|| idx>=size) {
-            System.out.println("invalid index ");
-            return;
-        }
+        if(idx<0|| idx>=size) return;
         if(idx==0) {
             deleteAtHead();
             return;

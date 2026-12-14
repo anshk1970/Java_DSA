@@ -23,7 +23,6 @@ public class RelationalOperators {
         // <= Less Than or Equal To
         System.out.println("b <= a : " + (b <= a));  // false
 
-
     //boolean DataType
         boolean flag = (5>3);
         System.out.println(flag);  // true

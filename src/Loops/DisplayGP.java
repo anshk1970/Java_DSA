@@ -8,7 +8,7 @@ public class DisplayGP {
         int n = sc.nextInt();
         int a = 1, r = 2;  // a = starting point ,  r = common ratio
         for(int i = 1;i<=n;i++){
-            System.out.println(a);
+            System.out.print(a+" ");
             a*=r;
         }
     }

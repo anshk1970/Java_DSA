@@ -8,8 +8,6 @@ public class TernaryOperator {
         int num = sc.nextInt();
 
        // (Condition) ? sach : jhoot     //Basic Syntax
-
-
         int ansh = (num>=0)? 100: 0;
         System.out.println(ansh);
 

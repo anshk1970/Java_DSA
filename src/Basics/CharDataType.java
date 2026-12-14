@@ -15,11 +15,11 @@ public class CharDataType {
 
 
         // HACK OF  ASCII
-        char m = 'M';
-        System.out.println(m*1);  //ASCII VALUE
+        char n = 'N';
+        System.out.println(n*1);  //ASCII VALUE
 
         //Integer to Character
-        int a = 77;
+        int a = 78;
         char b = (char)a;  // yahan implicit typecasting nhi hoti
         System.out.println(b); // CHARACTER
 
